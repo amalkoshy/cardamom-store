@@ -1,0 +1,6 @@
+.logo {
+    height: 48px !important;
+    width: auto !important;
+    min-height: 48px;
+    object-fit: contain;
+}

@@ -1,0 +1,76 @@
+/* ProductBadge Styles */
+
+/* Top position (NEW badge) */
+.badgeContainer {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    z-index: 1;
+}
+
+/* Bottom position (READY TO SHIP) */
+.badgeContainerBottom {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    margin-top: 12px;
+    margin-bottom: 8px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-radius: 3px;
+    color: white;
+}
+
+/* Sale Badge - Red */
+.sale {
+    background-color: #e53935;
+    background: linear-gradient(135deg, #e53935 0%, #c62828 100%);
+}
+
+/* New Badge - Green (matching the image) */
+.new {
+    background-color: #2e7d32;
+    padding: 5px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 2px;
+}
+
+/* Out of Stock Badge - Gray */
+.outOfStock {
+    background-color: #757575;
+    background: linear-gradient(135deg, #757575 0%, #424242 100%);
+}
+
+/* Ready to Ship Badge - Teal/Blue (matching the image) */
+.readyToShip {
+    background-color: #0097a7;
+    color: white;
+    padding: 6px 14px;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 2px;
+    letter-spacing: 0.3px;
+}
+
+/* Best Seller Badge - Gold (for future use) */
+.bestSeller {
+    background-color: #ffa000;
+    background: linear-gradient(135deg, #ffa000 0%, #ff6f00 100%);
+}
+
+/* Limited Badge - Purple (for future use) */
+.limited {
+    background-color: #7b1fa2;
+    background: linear-gradient(135deg, #7b1fa2 0%, #4a148c 100%);
+}

@@ -1,0 +1,21 @@
+.root {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+.heading {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin-bottom: 1.5rem;
+}
+
+.root_empty {}
+.root_1column { composes: root; }
+.root_2columnsLeft { composes: root; }
+.root_2columnsRight { composes: root; }
+.root_3columns { composes: root; }
+.root_cmsFullWidth { composes: root; }
+.root_categoryFullWidth { composes: root; }
+.root_productFullWidth { composes: root; }

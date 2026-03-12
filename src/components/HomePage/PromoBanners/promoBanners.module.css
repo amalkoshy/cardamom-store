@@ -1,0 +1,134 @@
+.root {
+    margin-bottom: 3rem;
+}
+
+/* Trust Bar */
+.trustBar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+    padding: 1.5rem 0;
+    border-top: 1px solid #d4c5a9;
+    border-bottom: 1px solid #d4c5a9;
+}
+
+@media (max-width: 768px) {
+    .trustBar {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .trustBar {
+        grid-template-columns: 1fr;
+    }
+}
+
+.trustBadge {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    justify-content: center;
+}
+
+.trustIcon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #1a4301 0%, #4a7c23 100%);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.trustText {
+    display: flex;
+    flex-direction: column;
+}
+
+.trustText strong {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #1a202c;
+}
+
+.trustText span {
+    font-size: 0.75rem;
+    color: #718096;
+}
+
+/* Promo Grid */
+.promoGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .promoGrid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+}
+
+.promoCard {
+    position: relative;
+    border-radius: 16px;
+    padding: 2rem;
+    text-decoration: none;
+    color: #1a202c;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    min-height: 200px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.promoCard:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.promoEmoji {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.promoSubtitle {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: rgba(26, 32, 44, 0.6);
+}
+
+.promoTitle {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin: 0.25rem 0 0.5rem;
+    color: #1a202c;
+}
+
+.promoDescription {
+    font-size: 0.9rem;
+    color: rgba(26, 32, 44, 0.7);
+    margin-bottom: 1rem;
+    flex: 1;
+}
+
+.promoLink {
+    font-weight: 700;
+    font-size: 0.875rem;
+    color: #1a202c;
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+.promoCard:hover .promoLink {
+    transform: translateX(4px);
+}
